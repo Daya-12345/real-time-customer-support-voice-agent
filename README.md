@@ -62,7 +62,7 @@ Audio Output
 
 ### Main Interface
 
-![Main UI](screenshots/home-ui.png)
+![Main UI](screenshots/Home-UI.png)
 
 ### Listening State
 
