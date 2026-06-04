@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Voice Agent Playground</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Real-Time Customer Support Voice Agent</h1>
+
+    <p>
+    Speech-to-Text • Phi3 • Text-to-Speech • Latency Monitoring
+    </p>
+
+    <div class="agent-card">
+        <h2>SupportBot</h2>
+        <p>Customer Support Voice Agent</p>
+    </div>
+    
+    <h3 id="status">
+        ✅ Ready
+    </h3>
+
+    <div class="voice-orb"></div>
+
+    <textarea
+        id="transcript"
+        placeholder="Speak here..."
+    ></textarea>
+
+    <br>
+
+    <button id="startBtn">
+        🎤 Start Listening
+    </button>
+
+    <button id="askBtn">
+        🤖 Ask AI
+    </button>
+
+    <button id="stopBtn">
+        🛑 Interrupt
+    </button>
+
+    <h2>AI Response</h2>
+
+    <h3 id="latencyBox">
+        Latency: -
+    </h3>
+
+    <div id="responseBox"></div>
+
+</div>
+
+<script src="/static/app.js"></script>
+
+</body>
+</html>

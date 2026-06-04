@@ -1,0 +1,151 @@
+body{
+    margin:0;
+    font-family:'Segoe UI',sans-serif;
+
+    background: linear-gradient(
+        135deg,
+        #0f172a,
+        #1e1b4b,
+        #312e81
+    );
+
+    min-height:100vh;
+
+    color:white;
+}
+
+.container{
+
+    width:1100px;
+
+    margin:auto;
+
+    margin-top:40px;
+
+    padding:40px;
+
+    background:rgba(255,255,255,0.08);
+
+    backdrop-filter:blur(12px);
+
+    border-radius:25px;
+
+    text-align:center;
+}
+
+textarea{
+
+    width:100%;
+
+    height:150px;
+
+    padding:20px;
+
+    font-size:18px;
+
+    border:none;
+
+    border-radius:15px;
+
+    background:rgba(255,255,255,0.08);
+
+    color:white;
+}
+
+textarea::placeholder{
+    color:#cbd5e1;
+}
+
+button{
+    margin-top:20px;
+    padding:12px 25px;
+    font-size:18px;
+    cursor:pointer;
+    margin-right:10px;
+    border:none;
+    border-radius:8px;
+    color:white;
+}
+
+#responseBox{
+
+    margin-top:20px;
+
+    background:rgba(255,255,255,0.08);
+
+    backdrop-filter:blur(10px);
+
+    padding:25px;
+
+    min-height:120px;
+
+    border-radius:15px;
+
+    text-align:left;
+
+    color:white;
+}
+
+#startBtn{
+    background:#4CAF50;
+}
+
+#askBtn{
+    background:#2196F3;
+}
+
+#stopBtn{
+    background:#f44336;
+}
+
+.voice-orb{
+
+    width:220px;
+    height:220px;
+
+    margin:20px auto;
+
+    border-radius:50%;
+
+    background:
+    radial-gradient(
+        circle,
+        #facc15,
+        #f97316
+    );
+
+    box-shadow:
+    0 0 40px #f97316,
+    0 0 80px #f97316;
+
+    animation:pulse 1.2s infinite;
+}
+
+@keyframes pulse{
+
+    0%{
+        transform:scale(1);
+    }
+
+    50%{
+        transform:scale(1.1);
+    }
+
+    100%{
+        transform:scale(1);
+    }
+}
+
+.agent-card{
+    margin-bottom:15px;
+}
+
+.agent-card h2{
+    margin:0;
+    color:#ffffff;
+}
+
+.agent-card p{
+    margin:5px 0;
+    color:#d1d5db;
+}
